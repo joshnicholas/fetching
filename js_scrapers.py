@@ -970,4 +970,4 @@ Array.from(
 );""",
 '.container', False, 'mid')
 
-import wiki_random
+# import wiki_random
